@@ -65,32 +65,35 @@ export default function CanvasHero({ progress }: CanvasHeroProps) {
     const iw = img.width;
     const ih = img.height;
 
-    // Using "contain" logic so the image fits fully without cropping,
-    // blending seamlessly into the #050505 background.
+    // Using "cover" logic so the image fills the screen
     const canvasRatio = cw / ch;
     const imgRatio = iw / ih;
 
     let renderWidth = cw;
     let renderHeight = ch;
 
-    // For absolute cinematic layout, we often use scale to fit (contain):
     if (canvasRatio > imgRatio) {
-      renderWidth = ch * imgRatio;
-      renderHeight = ch;
-    } else {
       renderWidth = cw;
       renderHeight = cw / imgRatio;
+    } else {
+      renderWidth = ch * imgRatio;
+      renderHeight = ch;
     }
 
-    const offsetX = (cw - renderWidth) / 2;
-    const offsetY = (ch - renderHeight) / 2;
+    // Apply scale 1.05 to hide any edge compression artifacts
+    const scaleFactor = 1.05;
+    const finalWidth = renderWidth * scaleFactor;
+    const finalHeight = renderHeight * scaleFactor;
 
-    // Paint background #050505
-    ctx.fillStyle = "#050505";
+    const offsetX = (cw - finalWidth) / 2;
+    const offsetY = (ch - finalHeight) / 2;
+
+    // Paint background #000000
+    ctx.fillStyle = "#000000";
     ctx.fillRect(0, 0, cw, ch);
 
     // Draw the image
-    ctx.drawImage(img, offsetX, offsetY, renderWidth, renderHeight);
+    ctx.drawImage(img, offsetX, offsetY, finalWidth, finalHeight);
   };
 
   useMotionValueEvent(progress, "change", (latest) => {

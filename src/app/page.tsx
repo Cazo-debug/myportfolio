@@ -82,28 +82,28 @@ export default function Home() {
   const ctaY = useTransform(smoothProgress, [0.8, 0.9], [50, 0]);
 
   return (
-    <main className="relative bg-charcoal">
+    <main className="relative bg-black">
       <NavBar />
 
       {/* ================= HERO CANVAS SECTION (350vh) ================= */}
       <div ref={canvasSectionRef} className="h-[350vh] relative">
-        <div className="sticky top-0 h-screen w-full flex items-center justify-center overflow-hidden bg-charcoal">
+        <div className="sticky top-0 h-screen w-full flex items-center justify-center overflow-hidden bg-black px-4 md:px-8 lg:px-16 py-0">
           <motion.div style={{ opacity: heroOpacity, scale: heroScale }} className="absolute inset-0 w-full h-full transform origin-center">
             <CanvasHero progress={canvasProgress} />
           </motion.div>
-          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-charcoal to-transparent pointer-events-none z-10" />
-          <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-charcoal to-transparent pointer-events-none z-10" />
+          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black to-transparent pointer-events-none z-10" />
+          <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black to-transparent pointer-events-none z-10" />
         </div>
       </div>
 
       {/* ================= CONTENT SCROLL (400vh) ================= */}
       <div ref={contentSectionRef} className="h-[400vh] relative z-20 layout-content-wrapper">
-        <div className="sticky top-0 h-screen w-full flex items-center justify-center overflow-hidden bg-charcoal pointer-events-none">
+        <div className="sticky top-0 h-screen w-full flex items-center justify-center overflow-hidden bg-black pointer-events-none">
 
           {/* ================= SECTION A: TEXT REVEAL ================= */}
           <motion.div
             style={{ opacity: textRevealOpacity, y: textRevealY, filter: textRevealBlur }}
-            className="absolute inset-0 flex flex-col items-center justify-center pointer-events-auto px-6"
+            className="absolute inset-0 flex flex-col items-center justify-center pointer-events-auto px-4 md:px-8 lg:px-16 py-0"
           >
             <h2 className="text-white/50 text-xl md:text-2xl font-medium tracking-tight mb-8">Need design for</h2>
             <div className="flex flex-col text-center space-y-4 text-5xl md:text-7xl font-bold tracking-tighter text-white/90">
@@ -116,7 +116,7 @@ export default function Home() {
           {/* ================= SECTION B: CIRCULAR GALLERY ================= */}
           <motion.div
             style={{ opacity: galleryOpacity, y: galleryY }}
-            className="absolute inset-0 flex flex-col items-center justify-center pointer-events-auto px-6 max-w-7xl mx-auto w-full"
+            className="absolute inset-0 flex flex-col items-center justify-center pointer-events-auto px-4 md:px-8 lg:px-16 py-0 max-w-7xl mx-auto w-full"
           >
             <div className="text-center mb-8">
               <BlurText
@@ -146,7 +146,7 @@ export default function Home() {
           {/* ================= SECTION C: DESIGNER FEATURE ================= */}
           <motion.div
             style={{ opacity: designerOpacity, y: designerY }}
-            className="absolute inset-0 flex items-center justify-center pointer-events-auto max-w-6xl mx-auto w-full px-6"
+            className="absolute inset-0 flex items-center justify-center pointer-events-auto max-w-6xl mx-auto w-full px-4 md:px-8 lg:px-16 py-0"
           >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center w-full">
               <div className="space-y-6">
@@ -182,7 +182,7 @@ export default function Home() {
           {/* ================= SECTION D: FINAL CTA ================= */}
           <motion.div
             style={{ opacity: ctaOpacity, y: ctaY }}
-            className="absolute inset-0 flex flex-col items-center justify-center pointer-events-auto text-center"
+            className="absolute inset-0 flex flex-col items-center justify-center pointer-events-auto text-center px-4 md:px-8 lg:px-16 py-0"
           >
             <h2 className="text-5xl md:text-7xl font-bold text-white/90 tracking-tighter mb-4">Wear your identity.</h2>
             <p className="text-white/50 text-xl mb-12 tracking-tight">Custom apparel for events, teams, and brands.</p>
