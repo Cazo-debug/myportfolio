@@ -7,7 +7,7 @@ import FAQ from "@/components/FAQ";
 import MiniPortfolio from "@/components/MiniPortfolio";
 import Footer from "@/components/Footer";
 import { Mail } from "lucide-react";
-import Link from "next/link";
+
 
 export default function ContactPage() {
 
@@ -51,10 +51,10 @@ export default function ContactPage() {
             </div>
 
             <h1 className="text-5xl md:text-7xl font-bold tracking-tighter text-white/90 mb-4">
-              Let's Build Something.
+              Let&apos;s Build Something.
             </h1>
             <p className="text-white/50 text-xl font-light mb-12">
-              Got a vision? Let's talk.
+              Got a vision? Let&apos;s talk.
             </p>
 
             <div className="space-y-2 mb-12">

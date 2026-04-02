@@ -65,11 +65,11 @@ export default function AsymmetricGrid({ images }: AsymmetricGridProps) {
           variants={itemVariants}
           className={`relative overflow-hidden group rounded-xl ${item.className}`}
         >
-          {/* using standard img for ease with external unsplash links */}
-          <img
+          <Image
             src={item.src}
             alt={item.alt}
-            className="w-full h-full object-cover grayscale-reveal"
+            fill
+            className="object-cover grayscale-reveal"
           />
           <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-700 pointer-events-none" />
         </motion.div>

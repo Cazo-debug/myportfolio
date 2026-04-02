@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Play } from "lucide-react";
+import Image from "next/image";
 
 interface CinematicVideoProps {
   videos?: { id: string; title: string; thumbnailUrl: string }[];
@@ -55,7 +56,7 @@ export default function CinematicVideo({ videos }: CinematicVideoProps) {
       viewport={{ once: true, margin: "-100px" }}
       className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full"
     >
-      {items.map((item, i) => (
+      {items.map((item) => (
         <motion.div
           key={item.id}
           variants={itemVariants}
@@ -63,10 +64,11 @@ export default function CinematicVideo({ videos }: CinematicVideoProps) {
         >
           {/* Thumbnail */}
           <div className="absolute inset-0 grayscale-reveal">
-            <img
+            <Image
               src={item.thumbnailUrl}
               alt={item.title}
-              className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-700"
+              fill
+              className="object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-700"
             />
           </div>
 
