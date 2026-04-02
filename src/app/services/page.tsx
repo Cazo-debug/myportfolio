@@ -222,7 +222,7 @@ export default function ServicesPage() {
           </motion.div>
           <div className="mt-12 text-center border border-white/10 rounded-2xl p-8 bg-white/[0.01]">
             <p className="text-white/50 mb-4">Need something uniquely tailored for a massive event?</p>
-            <Link href="#" className="font-semibold text-white hover:text-[#00D6FF] transition-colors border-b border-transparent hover:border-[#00D6FF] pb-1">Let's discuss a Custom Package →</Link>
+            <Link href="#" className="font-semibold text-white hover:text-[#00D6FF] transition-colors border-b border-transparent hover:border-[#00D6FF] pb-1">Let&apos;s discuss a Custom Package →</Link>
           </div>
         </section>
 
