@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-
+import Link from 'next/link'
 import CircularGallery from "@/components/CircularGallery";
 import AsymmetricGrid from "@/components/AsymmetricGrid";
 import CinematicVideo from "@/components/CinematicVideo";
