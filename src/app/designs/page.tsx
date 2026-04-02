@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Link from "next/link";
+
 import CircularGallery from "@/components/CircularGallery";
 import AsymmetricGrid from "@/components/AsymmetricGrid";
 import CinematicVideo from "@/components/CinematicVideo";
@@ -12,7 +12,7 @@ export default function DesignsPage() {
   return (
     <main className="min-h-screen bg-[#050505] text-white/90 selection:bg-[#00D6FF]/30 selection:text-white">
       <NavBar />
-      
+
       {/* SECTION 1: CIRCULAR GALLERY HERO */}
       <section className="relative min-h-screen flex flex-col items-center justify-center pt-32 pb-20 overflow-hidden">
         <motion.div
@@ -164,7 +164,7 @@ export default function DesignsPage() {
           </motion.div>
         </div>
       </section>
-      
+
     </main>
   );
 }

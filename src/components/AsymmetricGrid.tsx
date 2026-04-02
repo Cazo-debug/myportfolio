@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
+
 
 interface AsymmetricGridProps {
   images?: { src: string; alt: string; className?: string }[];
